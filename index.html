@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#ffffff" />
+  <meta name="description" content="Cloday&#8217;s software developer portfolio, projects, skills, and contact information." />
+  <title>Cloday — Software Developer Portfolio</title>
+  <link rel="icon" type="image/png" href="assets/images/cloday-profile.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+:root{--bg:#fff;--panel:#fff;--panel2:#f7f7f7;--line:#e5e5e5;--text:#171717;--muted:#666;--green:#b58b00;--purple:#b58b00;--mono:'DM Mono',monospace;--sans:'Manrope',sans-serif}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--text);font-family:var(--sans);line-height:1.6}a{color:inherit;text-decoration:none}.wrap{width:min(1080px,calc(100% - 40px));margin:auto}.grid-bg{display:none}
+header{height:70px;display:flex;align-items:center;background:#fff;border-bottom:1px solid var(--line)}nav{display:flex;justify-content:flex-start;align-items:center;gap:28px}.brand{font-weight:800;font-size:15px;letter-spacing:-.4px;display:flex;align-items:center;gap:10px}.brand-mark{height:30px;width:30px;border-radius:7px;background:#171717;color:white;display:grid;place-items:center;font-family:var(--mono);font-weight:500}.links{display:flex;gap:20px;color:var(--muted);font-size:13px}.links a:hover{color:var(--green)}.nav-cta{font-size:12px;border:1px solid var(--line);border-radius:6px;padding:9px 13px;color:var(--green)}.nav-cta:hover{background:#f0f4fa}
+.hero{min-height:520px;display:grid;grid-template-columns:1.2fr .8fr;align-items:center;gap:56px;padding:72px 0}.eyebrow,.label{font:11px var(--mono);letter-spacing:.8px;text-transform:uppercase;color:var(--green)}.eyebrow{display:flex;align-items:center;gap:9px}.hero-signature{gap:10px;margin-bottom:4px}.signature-name{font:800 14px var(--sans);letter-spacing:2px;color:var(--text)}.signature-separator{font:18px var(--mono);color:var(--green)}.signature-role{font:10px var(--mono);letter-spacing:1px;color:var(--green);border:1px solid #e8db9e;border-radius:3px;padding:4px 7px}.dot{width:7px;height:7px;background:#e6bd00;border-radius:50%}.hero h1{font-size:clamp(44px,6vw,68px);line-height:1.08;letter-spacing:-3px;margin:20px 0}.hero h1 span{color:var(--green)}.hero h1.hero-title{font-size:clamp(50px,6.5vw,76px);line-height:1.02;letter-spacing:-3px}.hero h1.hero-title span{font-size:clamp(24px,3.5vw,40px);letter-spacing:-1px;white-space:nowrap}.hero p{max-width:560px;color:var(--muted);font-size:15px;line-height:1.85;margin:0}.actions{display:flex;gap:10px;margin-top:27px}.button{display:inline-flex;align-items:center;gap:8px;padding:11px 16px;border-radius:6px;font-weight:700;font-size:13px;transition:.15s}.button.primary{background:#f0c400;color:#171717}.button.primary:hover{background:#dfb500}.button.secondary{border:1px solid var(--line);color:var(--text);background:#fff}.button.secondary:hover{border-color:#9aa7b7}
+.profile-card{border:0;background:transparent;border-radius:0;padding:0;box-shadow:none}.profile-card:before{display:none}.card-top{display:flex;justify-content:space-between;align-items:center}.profile-card h2{text-align:center;margin:0;font-size:24px;letter-spacing:-.5px}.profile-name{padding:14px 0 5px;font-size:27px!important}.profile-photo{display:block;width:150px;height:150px;object-fit:cover;border-radius:50%;margin:24px auto 0;border:3px solid #f1f3f6;box-shadow:none}.profile-photo:hover{animation:profile-spin 1.5s linear infinite}@keyframes profile-spin{to{transform:rotate(360deg)}}@media(prefers-reduced-motion:reduce){.profile-photo:hover{animation:none}}
+section{padding:72px 0;border-top:1px solid var(--line)}.section-head{display:flex;justify-content:space-between;align-items:end;margin-bottom:28px}.section-head h2{font-size:32px;letter-spacing:-1.2px;margin:7px 0 0}.section-head p{max-width:380px;color:var(--muted);font-size:13px;margin:0}.projects{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}.project{display:block;border:1px solid var(--line);background:#fff;border-radius:9px;padding:16px;transition:.15s}.project:hover{border-color:#b7c4d4;box-shadow:0 8px 20px #25344a0b}.project-art{height:120px;border-radius:6px;margin-bottom:17px;position:relative;overflow:hidden;background:#f4f4f4}.project-art img{display:block;width:100%;height:100%;object-fit:cover;border-radius:6px}.empty-can-art{display:flex;align-items:center;justify-content:center;gap:15px;background:linear-gradient(135deg,#f7f7f7,#e9e9e9)}.can-visual{font-size:42px;line-height:1}.empty-label{font:10px var(--mono);letter-spacing:.8px;color:#555}.dark-theme .empty-can-art{background:linear-gradient(135deg,#292929,#202020)}.dark-theme .empty-label{color:#ccc}.project:nth-child(2) .project-art,.project:nth-child(3) .project-art,.project:nth-child(4) .project-art{background:#f4f4f4}.art-lines{position:absolute;inset:0;background:linear-gradient(transparent 96%,#41536c0a 96%),linear-gradient(90deg,transparent 96%,#41536c0a 96%);background-size:24px 24px}.art-window{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:57%;height:65%;border:1px solid #d5dce5;border-radius:6px;background:#fff;box-shadow:0 3px 10px #25344a12;padding:12px}.window-dots{display:flex;gap:4px}.window-dots i{width:5px;height:5px;border-radius:50%;background:#b8c1cc}.window-bar{height:5px;width:50%;background:#e0b400;margin-top:12px;border-radius:4px}.window-row{display:flex;gap:6px;margin-top:9px}.window-row i{height:25px;flex:1;border-radius:3px;background:#edf1f5}.project-title{margin-bottom:7px}.project-actions{display:flex;flex-direction:row;align-items:center;gap:8px;flex-wrap:wrap;margin-top:14px}.play-button{display:inline-flex;align-items:center;gap:5px;white-space:nowrap;background:#f0c400;color:#171717;border-radius:4px;padding:5px 8px;font-size:10px;font-weight:700}.roblox-mark{width:12px;height:12px;display:block;flex:none}.video-button{display:inline-flex;align-items:center;gap:5px;white-space:nowrap;border:1px solid var(--line);background:var(--panel);color:var(--text);border-radius:4px;padding:4px 7px;font-size:10px;font-weight:700}.video-button:hover{border-color:var(--green)}.steam-button{display:inline-flex;align-items:center;gap:6px;white-space:nowrap;border:0;background:#f0c400;color:#171717;border-radius:4px;padding:5px 8px;font:700 10px var(--sans);cursor:not-allowed}.steam-mark{width:14px;height:14px;flex:none;color:#171717}.dark-theme .steam-button{background:#f0c400;color:#171717}.dark-theme .steam-mark{color:#171717}.dark-theme .video-button{background:#1b1b1b;color:var(--text)}.project:hover .play-button{background:#dfb500}.project h3{margin:0;font-size:17px;letter-spacing:-.3px}.arrow{color:var(--green);font-size:18px}.project p{font-size:13px;color:var(--muted);margin:8px 0 14px;line-height:1.7}.project .project-role{display:flex;flex-wrap:wrap;align-items:center;gap:6px;font-size:11px;margin:0 0 12px}.project-role strong{color:var(--text);font-weight:700}.project-role span{color:var(--muted)}.tags{display:flex;gap:7px;flex-wrap:wrap}.tag{font:10px var(--mono);color:#4d5d72;background:#f1f4f7;padding:5px 8px;border-radius:4px}
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:center}.about-photo{display:flex;justify-content:center;align-items:center}.about-photo img{display:block;width:min(100%,280px);aspect-ratio:1;object-fit:cover;border-radius:50%;border:4px solid #f0c400}.about-copy h2{font-size:34px;line-height:1.2;letter-spacing:-1.5px;margin:10px 0 17px}.about-copy p{color:var(--muted);font-size:14px;line-height:1.9}.skill-box{border:1px solid var(--line);background:#fff;border-radius:9px;padding:22px}.skill-box h3{font-size:14px;margin:0 0 12px}.skill-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}.language-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}.skill-item{position:relative;overflow:hidden;background:#fafafa;border:1px solid var(--line);border-radius:7px;padding:11px 12px}.skill-item:before{content:'';position:absolute;left:0;top:0;bottom:0;width:3px;background:#d8d8d8}.skill-item.advanced:before{background:#e0b400}.skill-row{display:flex;align-items:center;justify-content:space-between;gap:6px}.skill-row strong{font-size:11px}.skill-row span{font:9px var(--mono);color:#816500;background:#fff5c2;border:1px solid #f1df89;border-radius:20px;padding:3px 6px;white-space:nowrap}.skill-item.good .skill-row span{color:#5f6670;background:#f0f1f3;border-color:#e0e2e6}.skill-pips{display:flex;gap:4px;margin-top:10px}.skill-pips i{width:15px;height:3px;border-radius:5px;background:#dedede}.skill-pips i.on{background:#e0b400}.dark-theme .skill-item{background:#222}.dark-theme .skill-row span{color:#f0c400;background:#3a3218;border-color:#65551c}.dark-theme .skill-item.good .skill-row span{color:#ddd;background:#303030;border-color:#444}.dark-theme .skill-pips i{background:#454545}.dark-theme .skill-pips i.on{background:#f0c400}.skill-tags{display:flex;flex-wrap:wrap;gap:8px}.skill-tags span{display:flex;align-items:center;justify-content:space-between;gap:12px;flex:1 1 42%;background:#f3f3f3;border:1px solid var(--line);border-radius:5px;padding:8px 10px;color:var(--text)}.skill-tags b{font-size:11px}.skill-tags small{font-size:9px;color:var(--muted)}.dark-theme .skill-tags span{background:#303030;color:#f5f5f5}.dark-theme .skill-tags small{color:#c4c4c4}.timeline{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:35px}.timeline article{border-left:2px solid #d9e1eb;padding:0 0 0 14px}.timeline small{font:10px var(--mono);color:var(--green)}.timeline h3{font-size:13px;margin:8px 0 5px}.timeline p{font-size:11px;color:var(--muted);margin:0}
+.link-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}.link-card{display:flex;justify-content:space-between;align-items:center;padding:17px;border:1px solid var(--line);border-radius:8px;background:#fff;transition:.15s}.link-card:hover{border-color:#aebccc;background:#fbfcfd}.link-card b{display:flex;align-items:center;gap:7px;font-size:13px}.social-logo{width:15px;height:15px;display:inline-block;vertical-align:middle;flex:none}.socials a{display:inline-flex;align-items:center;gap:5px}.link-card small{display:block;color:var(--muted);font-size:11px;margin-top:3px}.link-card i{font-style:normal;color:var(--green);font-size:18px}
+.contact{display:flex;align-items:center;justify-content:space-between;gap:30px;border:1px solid var(--line);border-radius:10px;background:#fff;padding:32px}.contact h2{font-size:30px;line-height:1.25;letter-spacing:-1px;margin:8px 0}.contact p{font-size:13px;color:var(--muted);margin:0}.contact-actions{display:flex;gap:10px;flex-shrink:0}.contact-details{min-width:260px;display:flex;flex-direction:column;align-items:flex-end;gap:5px}.discord-copy{display:inline-flex;align-items:center;gap:7px;border:0;background:transparent;color:var(--muted);font:12px var(--sans);padding:7px 2px;cursor:pointer}.discord-copy:hover{color:var(--green)}.discord-copy .discord-logo{color:#5865f2;width:17px;height:17px}.dark-theme .discord-copy .discord-logo{color:#9ca8ff}.discord-contact{display:flex;align-items:center;justify-content:space-between;gap:16px;margin-top:14px;padding-top:13px;border-top:1px solid var(--line);font-size:11px}.discord-name,.discord-actions{display:flex;align-items:center;gap:8px}.discord-logo{width:18px;height:18px;color:#5865f2}.discord-name strong{font-weight:700}.discord-actions a,.copy-discord{font:10px var(--sans);color:var(--green);background:none;border:0;padding:3px;cursor:pointer}.discord-actions a:hover,.copy-discord:hover{text-decoration:underline}.dark-theme .discord-logo{color:#9ca8ff}.contact-icon{font-size:15px}.contact-socials{display:flex;gap:16px;margin-top:16px;flex-wrap:wrap;font:10px var(--mono);color:var(--muted)}.contact-socials a:hover{color:var(--green)}footer{padding:24px 0;color:#778191;font:10px var(--mono);display:flex;justify-content:space-between}.socials{display:flex;gap:18px}footer a:hover{color:var(--green)}
+.nav-actions{display:flex;align-items:center;gap:9px;margin-left:auto}.theme-toggle{font:600 18px var(--sans);border:1px solid var(--line);border-radius:6px;background:var(--panel);color:var(--text);width:36px;height:36px;padding:0;display:grid;place-items:center;line-height:1;cursor:pointer}.theme-toggle:hover{border-color:var(--green)}
+body.dark-theme{--bg:#111;--panel:#1b1b1b;--panel2:#242424;--line:#383838;--text:#f5f5f5;--muted:#b8b8b8;--green:#f0c400;--purple:#f0c400;color-scheme:dark}
+.dark-theme header,.dark-theme .project,.dark-theme .skill-box,.dark-theme .link-card,.dark-theme .contact{background:#1b1b1b}
+.dark-theme .brand-mark{background:#f0c400;color:#171717}.dark-theme .button.secondary{background:#1b1b1b;color:var(--text);border-color:var(--line)}.dark-theme .button.secondary:hover,.dark-theme .link-card:hover,.dark-theme .nav-cta:hover{background:#272727;border-color:#5a5a5a}.dark-theme .project-art{background:#252525}.dark-theme .art-lines{background:linear-gradient(transparent 96%,#ffffff0a 96%),linear-gradient(90deg,transparent 96%,#ffffff0a 96%)}.dark-theme .art-window{background:#1b1b1b;border-color:#414141}.dark-theme .window-dots i{background:#888}.dark-theme .window-row i,.dark-theme .tag{background:#303030;color:#ddd}.dark-theme .profile-photo{border-color:#353535}
+@media(max-width:760px){.wrap{width:min(100% - 32px,560px)}.links{display:none}.hero{grid-template-columns:1fr;gap:34px;padding:55px 0}.hero h1{letter-spacing:-2px}.profile-card{max-width:440px;width:100%;margin:auto}.section-head{display:block}.section-head p{margin-top:10px}.projects{grid-template-columns:1fr}.about-grid{grid-template-columns:1fr;gap:22px}.language-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.timeline{grid-template-columns:1fr;gap:17px}.contact{display:block;padding:25px}.contact-details{align-items:flex-start;margin-top:20px}.contact-actions{margin-top:20px;flex-wrap:wrap}.contact h2{font-size:27px}section{padding:56px 0}footer{gap:14px;flex-direction:column}.hero{min-height:auto}}
+@media(max-width:520px){.link-grid{grid-template-columns:1fr}.hero h1{font-size:48px}.hero h1.hero-title{font-size:54px}.hero h1.hero-title span{font-size:clamp(19px,6vw,28px)}.section-head h2,.about-copy h2{font-size:28px}.actions{flex-wrap:wrap}}
+</style>
+</head>
+<body>
+  <div class="grid-bg"></div>
+  <header><nav class="wrap"><a class="brand" href="#home"><span class="brand-mark">&lt;/&gt;</span> CLODAY</a><div class="links"><a href="#projects">Projects</a><a href="#about">About</a><a href="#links">Links</a><a href="#contact">Contact</a></div><div class="nav-actions"><button class="theme-toggle" id="themeToggle" type="button" aria-label="Switch to dark mode" title="Switch to dark mode"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.2 15.5A8.5 8.5 0 0 1 8.5 3.8 8.5 8.5 0 1 0 20.2 15.5Z"/></svg></button></div></nav></header>
+  <main>
+    <div class="wrap hero" id="home">
+      <div><h1 class="hero-title">CLODAY<br><span>SOFTWARE DEVELOPER</span></h1><p>With nearly five years of experience, I build with Roblox, Lua, Python, and web technologies.</p><div class="actions"><a class="button primary" href="#projects">View projects</a></div></div>
+      <aside class="profile-card"><img class="profile-photo" src="assets/images/cloday-profile.png" alt="Cloday profile photo"><h2 class="profile-name">Cloday</h2></aside>
+    </div>
+    <section id="projects"><div class="wrap"><div class="section-head"><div><h2>My projects<span style="color:var(--green)">.</span></h2></div></div><div class="projects"><article class="project"><div class="project-art"><img src="assets/images/empty-can-decoy-cover.jpeg" alt="Empty Can Decoy mod cover"></div><div class="project-title"><h3>Empty Can Decoy</h3></div><p>A Project Zomboid mod that lets you throw empty cans to distract nearby zombies.</p><div class="project-actions"><button class="steam-button" type="button" disabled title="Steam page coming soon"><svg class="steam-mark" viewBox="0 0 32 32" aria-hidden="true"><circle cx="21" cy="9" r="8" fill="none" stroke="currentColor" stroke-width="3.5"/><circle cx="21" cy="9" r="3.2" fill="currentColor"/><path d="m10.5 21 6.2-6.4" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round"/><circle cx="7" cy="24" r="5.2" fill="currentColor"/><circle cx="7" cy="24" r="2" fill="#f0c400"/></svg><span>Download on Steam</span></button><a class="video-button" href="https://youtu.be/bycOg_XWLbU" target="_blank" rel="noreferrer">Watch on YouTube</a></div></article>
+      <article class="project"><div class="project-art"><img src="assets/images/tiny-tails-cover.jpg" alt="Tiny Tails game cover"></div><div class="project-title"><h3>Tiny Tails</h3></div><p>The Roblox game won first place in a Game Jam.</p><p class="project-role"><strong>Role: Lead Scripter &amp; Programmer 📜</strong><span>(Scripting &amp; Mechanics)</span></p><div class="project-actions"><a class="play-button" href="https://www.roblox.com/games/71960716611475/Tiny-Tails" target="_blank" rel="noreferrer" aria-label="Play Tiny Tails on Roblox"><svg class="roblox-mark" viewBox="0 0 100 100" aria-hidden="true"><path fill="currentColor" fill-rule="evenodd" d="M25 5h70v70H25zM47 27h18v18H47z" transform="rotate(15 50 50)"/></svg> Play on Roblox</a><a class="video-button" href="https://www.youtube.com/watch?v=qnob2rmctFs&amp;t=405s" target="_blank" rel="noreferrer">Watch on YouTube</a></div></article>
+      
+      
+      
+    </div></div></section>
+    <section id="about"><div class="wrap"><div class="about-grid"><div class="about-copy"><h2>About me</h2><p>I enjoy turning ideas into useful experiences, especially through game systems and creative projects.</p></div><div class="about-photo"><img src="assets/images/about-profile.png" alt="Cloday"></div></div></div></section>
+    <section id="links"><div class="wrap"><div class="section-head"><div><h2>My links<span style="color:var(--green)">.</span></h2></div></div><div class="link-grid"><a class="link-card" href="https://github.com/Cloday000" target="_blank" rel="noreferrer"><span><b><svg class="social-logo" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 .8a11.2 11.2 0 0 0-3.54 21.83c.56.1.76-.24.76-.54v-2.1c-3.1.68-3.76-1.32-3.76-1.32-.51-1.3-1.25-1.65-1.25-1.65-1.02-.7.08-.7.08-.7 1.13.08 1.72 1.16 1.72 1.16 1 1.72 2.62 1.22 3.26.93.1-.73.39-1.22.71-1.5-2.48-.29-5.08-1.25-5.08-5.53 0-1.22.44-2.22 1.16-3-.12-.29-.5-1.43.11-2.98 0 0 .95-.3 3.08 1.15a10.7 10.7 0 0 1 5.6 0c2.13-1.45 3.08-1.15 3.08-1.15.61 1.55.23 2.69.11 2.98.72.78 1.16 1.78 1.16 3 0 4.29-2.6 5.24-5.09 5.52.4.35.76 1.03.76 2.08v3.11c0 .3.2.65.77.54A11.2 11.2 0 0 0 12 .8Z"/></svg>GitHub</b></span><i>↗</i></a><a class="link-card" href="https://x.com/cloday_" target="_blank" rel="noreferrer"><span><b><svg class="social-logo" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M18.9 2H22l-6.8 7.77L23.2 22h-6.25l-4.9-7.1L5.8 22H2.65l7.27-8.32L2 2h6.4l4.43 6.57L18.9 2Zm-1.1 18h1.73L7.48 3.9h-1.8L17.8 20Z"/></svg>Twitter</b></span><i>↗</i></a><a class="link-card" href="https://www.youtube.com/@cloday000" target="_blank" rel="noreferrer"><span><b><svg class="social-logo" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M23.5 6.2a3 3 0 0 0-2.12-2.13C19.5 3.56 12 3.56 12 3.56s-7.5 0-9.38.51A3 3 0 0 0 .5 6.2C0 8.08 0 12 0 12s0 3.92.5 5.8a3 3 0 0 0 2.12 2.13c1.88.51 9.38.51 9.38.51s7.5 0 9.38-.51a3 3 0 0 0 2.12-2.13C24 15.92 24 12 24 12s0-3.92-.5-5.8ZM9.55 15.6V8.4L15.82 12l-6.27 3.6Z"/></svg>YouTube</b></span><i>↗</i></a></div></div></section>
+    <section id="donate"><div class="wrap"><div class="contact"><div><h2>Support my work</h2></div><div class="contact-actions"><a class="button primary" href="https://ko-fi.com/cloday000" target="_blank" rel="noreferrer"><svg class="social-logo" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M3 6h14a1 1 0 0 1 1 1v1h1a3 3 0 1 1 0 6h-1v1a4 4 0 0 1-4 4H7a4 4 0 0 1-4-4V6Zm15 4v2h1a1 1 0 1 0 0-2h-1ZM9.1 8.4c-1.7-1.5-4.4 1-2.3 3.1L10 15l3.2-3.5c2.1-2.1-.6-4.6-2.3-3.1L10 9.3l-.9-.9Z"/></svg> Support me on Ko-fi</a></div></div></div></section>
+    <section id="contact"><div class="wrap"><div class="contact"><div><h2>Let&#8217;s work together.</h2><p>For projects and collaborations, email me or connect on Discord.</p></div><div class="contact-details"><a class="button primary" href="mailto:cloday000@gmail.com"><span class="contact-icon">✉</span> cloday000@gmail.com</a><button class="discord-copy" id="copyDiscord" type="button" aria-label="Copy Discord username cl0day"><svg class="discord-logo" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M19.7 5.2a18 18 0 0 0-4.4-1.4l-.6 1.2a16 16 0 0 0-5.4 0l-.6-1.2a18 18 0 0 0-4.4 1.4C1.5 9.3.7 13.3 1.1 17.2a18 18 0 0 0 5.4 2.7l1.2-1.9-1.9-.9.5-.4a13 13 0 0 0 11.4 0l.5.4-1.9.9 1.2 1.9a18 18 0 0 0 5.4-2.7c.5-4.5-.8-8.5-3.2-12Zm-9.2 8.9c-.8 0-1.4-.7-1.4-1.6s.6-1.6 1.4-1.6 1.4.7 1.4 1.6-.6 1.6-1.4 1.6Zm5 0c-.8 0-1.4-.7-1.4-1.6s.6-1.6 1.4-1.6 1.4.7 1.4 1.6-.6 1.6-1.4 1.6Z"/></svg><span>Discord: cl0day</span></button></div></div></div></section>
+  </main>
+  <footer class="wrap"><span>© Cloday</span><div class="socials"><a href="#home">Back to top</a></div></footer>
+<script>
+(function(){
+ const button=document.getElementById('themeToggle');
+ if(!button)return;
+ try{if(localStorage.getItem('cloday-theme')==='dark')document.body.classList.add('dark-theme')}catch(e){}
+ function updateLabel(){const dark=document.body.classList.contains('dark-theme');button.innerHTML=dark?'<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M4.93 4.93l1.42 1.42m11.3 11.3 1.42 1.42M2 12h2m16 0h2M4.93 19.07l1.42-1.42m11.3-11.3 1.42-1.42"/></svg>':'<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.2 15.5A8.5 8.5 0 0 1 8.5 3.8 8.5 8.5 0 1 0 20.2 15.5Z"/></svg>';button.setAttribute('aria-label',dark?'Switch to light mode':'Switch to dark mode');button.title=dark?'Switch to light mode':'Switch to dark mode'}
+ updateLabel();
+ button.addEventListener('click',function(){
+  document.body.classList.toggle('dark-theme');
+  try{localStorage.setItem('cloday-theme',document.body.classList.contains('dark-theme')?'dark':'light')}catch(e){}
+  updateLabel();
+ });
+ const copyDiscord=document.getElementById('copyDiscord');
+ if(copyDiscord){copyDiscord.addEventListener('click',async function(){try{if(navigator.clipboard){await navigator.clipboard.writeText('cl0day')}else{const field=document.createElement('textarea');field.value='cl0day';document.body.appendChild(field);field.select();document.execCommand('copy');field.remove()}copyDiscord.textContent='Copied!';setTimeout(()=>copyDiscord.innerHTML='<svg class="discord-logo" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M19.7 5.2a18 18 0 0 0-4.4-1.4l-.6 1.2a16 16 0 0 0-5.4 0l-.6-1.2a18 18 0 0 0-4.4 1.4C1.5 9.3.7 13.3 1.1 17.2a18 18 0 0 0 5.4 2.7l1.2-1.9-1.9-.9.5-.4a13 13 0 0 0 11.4 0l.5.4-1.9.9 1.2 1.9a18 18 0 0 0 5.4-2.7c.5-4.5-.8-8.5-3.2-12Zm-9.2 8.9c-.8 0-1.4-.7-1.4-1.6s.6-1.6 1.4-1.6 1.4.7 1.4 1.6-.6 1.6-1.4 1.6Zm5 0c-.8 0-1.4-.7-1.4-1.6s.6-1.6 1.4-1.6 1.4.7 1.4 1.6-.6 1.6-1.4 1.6Z"/></svg><span>Discord: cl0day</span>',1500)}catch(e){copyDiscord.textContent='Discord: cl0day'}})}
+})();
+</script>
+</body>
+</html>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
