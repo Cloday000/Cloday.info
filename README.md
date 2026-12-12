@@ -6,7 +6,6 @@ A personal portfolio website for **Cloday**, showcasing software and game develo
 
 - Responsive, single-page portfolio
 - Light and dark themes
-- Project cards for Tiny Tails and Empty Can Decoy
 - Links to GitHub, Twitter, YouTube, Roblox, and Ko-fi
 - Email contact and a copyable Discord username
 - Profile photos and project cover artwork
